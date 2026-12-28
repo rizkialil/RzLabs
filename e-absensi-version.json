@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0",
+  "libraryVersion": 1,
+  "releaseDate": "2026-12-28",
+  "changelog": [
+    "Perbaikan zona waktu otomatis mengikuti pengaturan Spreadsheet (WIB / WITA / WIT)",
+    "Perbaikan tanggal lokal browser pada Daftar Hadir, Monitoring, dan Absensi Sholat",
+    "Dukungan Apps Script Library dan tombol Cek Update di Dashboard Admin",
+    "Optimasi kecepatan loading halaman Web App"
+  ],
+  "notes": "Ganti versi Library EAbsensiCore di Apps Script tanpa perlu copy-paste kode.",
+  "contactUrl": ""
+}
