@@ -1,6 +1,6 @@
 {
-  "version": "1.4",
-  "libraryVersion": 4,
+  "version": "1.5",
+  "libraryVersion": 5,
   "releaseDate": "2026-12-29",
   "changelog": [
     "Menambahkan Bottom Navigation & tampilan responsif mobile-native + dukungan PWA pada tema Blogger",
