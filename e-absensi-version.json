@@ -1,8 +1,11 @@
 {
-  "version": "1.5",
-  "libraryVersion": 5,
+  "version": "1.6",
+  "libraryVersion": 6,
   "releaseDate": "2026-12-29",
   "changelog": [
+    "Menambahkan notifikasi WhatsApp Wali Murid otomatis via Fonnte (ON/OFF + Test Kirim WA) & tombol WA Manual gratis (wa.me) di Monitoring",
+    "Perbaikan anti-absen ganda (LockService, cegah duplikat absen 2x sehari & notifikasi jelas saat siswa sudah absen)",
+    "Perbaikan avatar kelas (VII/VIII/IX tampil utuh), sinkronisasi otomatis daftar kelas ke semua dropdown tanpa refresh, dan perbaikan warna form pada mode terang",
     "Menambahkan Bottom Navigation & tampilan responsif mobile-native + dukungan PWA pada tema Blogger",
     "Menambahkan fitur Dark Mode (tombol tema Gelap/Terang di Header & Halaman Login, tersimpan otomatis)",
     "Mengaktifkan Pusat Notifikasi (ikon lonceng) dinamis sesuai role Admin, Guru, Wakel, dan Siswa",
