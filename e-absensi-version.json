@@ -1,13 +1,15 @@
 {
-  "version": "1.0",
-  "libraryVersion": 1,
+  "version": "1.1",
+  "libraryVersion": 2,
   "releaseDate": "2026-12-28",
   "changelog": [
+    "Menambahkan fitur Dark Mode (tombol tema Gelap/Terang di Header & Halaman Login, tersimpan otomatis)",
+    "Mengaktifkan Pusat Notifikasi (ikon lonceng) dinamis sesuai role Admin, Guru, Wakel, dan Siswa",
     "Perbaikan zona waktu otomatis mengikuti pengaturan Spreadsheet (WIB / WITA / WIT)",
     "Perbaikan tanggal lokal browser pada Daftar Hadir, Monitoring, dan Absensi Sholat",
     "Dukungan Apps Script Library dan tombol Cek Update di Dashboard Admin",
     "Optimasi kecepatan loading halaman Web App"
   ],
-  "notes": "Ganti versi Library EAbsensiCore di Apps Script tanpa perlu copy-paste kode.",
+  "notes": "Ganti versi Library absenapp di Apps Script tanpa perlu copy-paste kode.",
   "contactUrl": "https://wa.me/6287778576169"
 }
