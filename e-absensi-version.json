@@ -1,8 +1,10 @@
 {
-  "version": "1.7",
-  "libraryVersion": 7,
+  "version": "1.8",
+  "libraryVersion": 8,
   "releaseDate": "2026-12-29",
   "changelog": [
+    "Meningkatkan keamanan akun dengan hash password SHA-256 + Salt di Spreadsheet (auto-migrasi otomatis saat login & utilitas migrasiSemuaPasswordKeHash)",
+    "Menambahkan fitur Lupa Password Admin (fungsi resetPasswordAdmin di Editor Apps Script untuk reset cepat ke admin / admin123)",
     "Menambahkan notifikasi WA Wali Murid otomatis via Fonnte (ON/OFF, Template Pesan custom, Test Kirim WA), menu Monitoring + WA Manual (wa.me) untuk Admin & Guru, serta pencarian Nama/NISN otomatis pada input manual Daftar Hadir",
     "Perbaikan anti-absen ganda (LockService, cegah duplikat absen 2x sehari & notifikasi jelas saat siswa sudah absen)",
     "Perbaikan avatar kelas (VII/VIII/IX tampil utuh), sinkronisasi otomatis daftar kelas ke semua dropdown tanpa refresh, dan perbaikan warna form pada mode terang",
