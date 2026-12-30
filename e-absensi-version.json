@@ -1,8 +1,9 @@
 {
-  "version": "2.0",
-  "libraryVersion": 10,
+  "version": "2.1",
+  "libraryVersion": 11,
   "releaseDate": "2026-12-30",
   "changelog": [
+    "Pengaturan Tahun Ajaran & Semester aktif di Profil Sekolah",
     "Notifikasi WhatsApp Wali Murid otomatis (Fonnte) dengan template pesan custom",
     "Tombol kirim WA manual wali murid di menu Monitoring (Admin & Guru)",
     "Pencarian nama/NISN otomatis pada input manual Daftar Hadir",
