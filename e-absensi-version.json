@@ -1,6 +1,6 @@
 {
-  "version": "1.9",
-  "libraryVersion": 9,
+  "version": "2.0",
+  "libraryVersion": 10,
   "releaseDate": "2026-12-30",
   "changelog": [
     "Notifikasi WhatsApp Wali Murid otomatis (Fonnte) dengan template pesan custom",
