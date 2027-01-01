@@ -1,20 +1,14 @@
 {
-  "version": "1.1",
-  "libraryVersion": 1,
-  "releaseDate": "2026-12-31",
+  "version": "1.2",
+  "libraryVersion": 2,
+  "releaseDate": "2027-01-01",
   "changelog": [
-    "Pengaturan Nama Aplikasi, Tahun Ajaran, & Semester aktif di Profil Sekolah",
-    "Notifikasi WhatsApp Wali Murid otomatis (Fonnte) dengan template pesan custom",
-    "Tombol kirim WA manual wali murid di menu Monitoring (Admin & Guru)",
-    "Pencarian nama/NISN otomatis pada input manual Daftar Hadir",
-    "Perlindungan anti-absen ganda dalam satu hari",
-    "Enkripsi password akun dan penguatan keamanan akses Admin",
-    "Fitur reset password Admin melalui Editor Apps Script",
-    "Pusat Notifikasi dinamis sesuai hak akses pengguna",
-    "Fitur Mode Gelap (Dark Mode) dan dukungan instalasi PWA di HP",
-    "Sinkronisasi otomatis daftar kelas dan penyesuaian zona waktu (WIB/WITA/WIT)",
-    "Fitur Cek Update aplikasi di Dashboard Admin"
+    "Sistem antrean notifikasi WA otomatis dengan jeda pengiriman, batas per siklus, dan batas harian agar proses scan absensi tetap cepat",
+    "Perlindungan pengiriman WA: blokir tanggal lampau, pencegahan pesan ganda, batas kirim ulang otomatis, dan jeda darurat saat gangguan",
+    "Mode kirim WA Hanya Status Penting (Terlambat, Pulang Cepat, Sakit, Izin, Alpa) untuk menghemat volume pengiriman harian",
+    "Opsi wajib persetujuan wali murid (Opt-in di Data Siswa) serta validasi nomor HP Indonesia yang lebih ketat",
+    "Panel pantauan status antrean WA (Menunggu, Terkirim, Gagal) dan tombol proses manual di menu Kelola Absen"
   ],
-  "notes": "Ganti versi Library absenapp di Apps Script tanpa perlu copy-paste kode.",
+  "notes": "Ganti versi Library absenapp ke versi 2 di Apps Script. Khusus fitur antrean WA otomatis, pastikan juga memperbarui Code.gs agar fungsi processWaQueue() tersedia.",
   "contactUrl": "https://wa.me/6287778576169"
 }
